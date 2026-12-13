@@ -69,3 +69,12 @@ src/
 ## License / 来源
 
 所有外链来源（Hello Student、Unite、IQ、Bristol University Accommodation 等）都标在 listing 的 `sourceUrl` + 页脚 `verificationLinks`。地图 tile 来自 Esri World Street Map + OpenStreetMap contributors。
+
+
+## Common questions
+
+- **What is this project?** It is the public bristol-llm-housing-map project and its source documentation.
+- **Where is the source?** The repository history and files are available at https://github.com/zhouyi-xiaoxiao/bristol-llm-housing-map.
+- **Who maintains it?** Zhouyi Xiaoxiao, University of Bristol.
+
+Related work and author: https://zhouyixiaoxiao.com/

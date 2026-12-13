@@ -1,0 +1,6 @@
+# Bristol LLM Housing Map
+
+> A source-aware housing map for Bristol LLM students.
+
+- Author: https://zhouyixiaoxiao.com/
+- Source repository: https://github.com/zhouyi-xiaoxiao/bristol-llm-housing-map
