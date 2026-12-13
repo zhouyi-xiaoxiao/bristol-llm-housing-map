@@ -315,7 +315,7 @@ export function MapView({ listings, selectedId, onSelect }: MapViewProps) {
         <span>Temple / Redcliffe</span>
         <em>{mapModeText}</em>
       </div>
-      <div ref={containerRef} className="leafletMap" aria-label="Interactive Bristol housing map" />
+      <div ref={containerRef} className="leafletMap" role="region" aria-label="Interactive Bristol housing map" />
       <a className="localMapAttribution" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
         © OpenStreetMap contributors
       </a>

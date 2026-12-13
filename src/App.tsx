@@ -87,6 +87,7 @@ function ListingCard({
         </div>
         <div
           className="rating"
+          role="img"
           aria-label={`推荐度 ${listing.priority}/5`}
           title={`推荐度 ${listing.priority}/5`}
         >
@@ -386,9 +387,12 @@ export default function App() {
             周易潇潇
             <span>zhouyixiaoxiao</span>
           </a>
-          <a className="socials homeLink" href="https://zhouyixiaoxiao.com/">
-            zhouyixiaoxiao.com ↗
-          </a>
+          <div className="navMeta">
+            <span className="archiveChip">ARCHIVED · 2026/27 ENTRY CYCLE · DATA LAST CHECKED APR 2026</span>
+            <a className="socials homeLink" href="https://zhouyixiaoxiao.com/">
+              zhouyixiaoxiao.com ↗
+            </a>
+          </div>
         </nav>
 
         <section className="heroGrid" id="top">
@@ -400,18 +404,15 @@ export default function App() {
               <span> within 20 minutes</span>
             </h1>
             <p className="intro">
-              面向中国 international LLM（法学硕士，Master of Laws）学生的 Studio + 1B1B / one-bedroom flat 筛选。以上课点
-              University of Bristol Law School / Wills Memorial Building 为中心，主列表保留步行约 20
-              分钟以内，略远但有参考价值的放入边界备选。
+              面向中国国际法学硕士学生，围绕 University of Bristol Law School / Wills Memorial Building 筛选 Studio 与一居室房源；主列表保留步行约 20 分钟以内的选项，略远但有参考价值的列入边界备选。
+            </p>
+            <p className="intro introEnglish" lang="en">
+              A focused shortlist of studios and one-bedroom homes for international Master of Laws students, centred on the University of Bristol Law School and Wills Memorial Building.
             </p>
             <div className="editionNote">
               <p>
                 这是为 2026 年 9 月入学整理的版本：房源、价格和申请日期都核对于 2026 年 4 月 27 日，之后没有再更新，现在只适合当作参照。2026
                 年 11 月 15 日复查过全部链接，已下架的房源页改链到网页存档或房源方首页。
-              </p>
-              <p lang="en">
-                A Chinese-language housing map for international Master of Laws students at the University of Bristol,
-                made for September 2026 entry. Listings and prices as checked on 27 April 2026; not updated since.
               </p>
             </div>
             <div className="heroActions">
@@ -423,7 +424,8 @@ export default function App() {
           </div>
           <div className="heroPlate" aria-label="Quick recommendation">
             <p className="plateNumber">{topPicks.length.toString().padStart(2, "0")}</p>
-            <p className="kicker">Most recommended</p>
+            <p className="kicker">07 Most recommended</p>
+            <p className="criterionNote">按 data.ts 中的 <code>topPick</code> 标记汇总；边界房源仍单独保留。</p>
             <ol>
               {topPicks.map((listing) => (
                 <li key={listing.id}>

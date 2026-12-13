@@ -1,11 +1,11 @@
 :root {
-  --paper: #f7f3ea;
+  --paper: #f5f4f0;
   --paper-2: #fffdf8;
   --paper-3: #ece5d8;
   --ink: #171411;
   --ink-2: #4a433b;
   --muted: #766d62;
-  --rule: #d8cfc1;
+  --rule: #d9d5cc;
   --red: #a33426;
   --red-2: #d34833;
   --olive: #77836d;
@@ -34,11 +34,7 @@ html {
 
 body {
   margin: 0;
-  background:
-    linear-gradient(90deg, rgba(23, 20, 17, 0.04) 1px, transparent 1px) 0 0 / 92px 92px,
-    radial-gradient(circle at 15% 0%, rgba(127, 163, 160, 0.25), transparent 32rem),
-    radial-gradient(circle at 95% 18%, rgba(163, 52, 38, 0.15), transparent 26rem),
-    var(--paper);
+  background: var(--paper);
 }
 
 button,
@@ -89,6 +85,24 @@ footer {
   border-bottom: 1px solid rgba(23, 20, 17, 0.16);
 }
 
+.navMeta {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.archiveChip {
+  border: 1px solid var(--rule);
+  padding: 6px 9px;
+  color: var(--ink-2);
+  font-family: var(--mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+}
+
 .brandMark {
   display: inline-grid;
   gap: 1px;
@@ -125,9 +139,9 @@ footer {
   max-width: 940px;
   margin: 18px 0 0;
   font-family: var(--display);
-  font-size: clamp(4.2rem, 13vw, 12rem);
+  font-size: clamp(3.8rem, 11.5vw, 10.8rem);
   font-weight: 500;
-  line-height: 0.84;
+  line-height: 0.9;
   letter-spacing: 0;
 }
 
@@ -185,6 +199,25 @@ footer {
   color: var(--muted);
   font-size: 0.84rem;
   line-height: 1.6;
+}
+
+.introEnglish {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.94em;
+}
+
+.criterionNote {
+  max-width: 30ch;
+  margin: -3px 0 14px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.55;
+}
+
+.criterionNote code {
+  font-family: var(--mono);
+  font-size: 0.9em;
 }
 
 .homeLink {
