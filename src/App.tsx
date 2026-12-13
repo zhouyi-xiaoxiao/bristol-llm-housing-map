@@ -424,8 +424,8 @@ export default function App() {
           </div>
           <div className="heroPlate" aria-label="Quick recommendation">
             <p className="plateNumber">{topPicks.length.toString().padStart(2, "0")}</p>
-            <p className="kicker">07 Most recommended</p>
-            <p className="criterionNote">按 data.ts 中的 <code>topPick</code> 标记汇总；边界房源仍单独保留。</p>
+            <p className="kicker">Most recommended</p>
+            <p className="criterionNote">按步行距离、房型与租期综合初筛的优先推荐清单；边界房源单独保留。</p>
             <ol>
               {topPicks.map((listing) => (
                 <li key={listing.id}>
